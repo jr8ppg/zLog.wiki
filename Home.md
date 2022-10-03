@@ -1,3 +1,9 @@
+## お知らせ
+マニュアルは↓のサイトに移転しました。引き続きよろしくお願いします。  
+[zLogユーザーズガイド](https://use.zlog.org/)
+
+
+<!--
 Welcome to the zLog 令和 Edition wiki!
 
 ![](https://github.com/jr8ppg/zLog/blob/images/zlog_main.png)
@@ -61,3 +67,4 @@ zlistwでZLOファイルの編集・更新を行うと日時がUTCになって�
 1. [設定](https://github.com/jr8ppg/zLog/wiki/%E8%A8%AD%E5%AE%9A)
 1. [リソース](https://github.com/jr8ppg/zLog/wiki/%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9)
 1. [メイリングリスト](https://github.com/jr8ppg/zLog/wiki/%E3%83%A1%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AA%E3%82%B9%E3%83%88)
+//-->
