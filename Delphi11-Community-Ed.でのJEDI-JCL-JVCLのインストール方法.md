@@ -1,6 +1,6 @@
 # JEDI JCL/JVCLのインストール
 
-ここではJEDIプロジェクトのJCLおよびJVCLのインストール方法を説明します。  
+Delphi 11 Community Editionでは、GetitパッケージマネージャよりJEDIプロジェクトのJCLおよびJVCLをインストールできなくなったので、自力でインストールする方法を説明します。  
 
 ## JEDI共通ソースを入手
 
