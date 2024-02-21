@@ -1,4 +1,4 @@
-2023.11頃にDelphi11 Community EditionのGetItにJEDI VCL/JVCLが登場しました。  
+2023.11頃にDelphi11 Community EditionのGetItにJEDI JCL/JVCLが登場しました。  
 
 ![getit_jedi](https://github.com/jr8ppg/zLog/assets/56021425/c713e556-00d4-4b91-a14b-4ef3e10bf15b)
 
