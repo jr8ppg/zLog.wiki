@@ -68,6 +68,8 @@ JEDI共通ファイルと同様にzipでダウンロードします。
 
 ### ソースの手直し
 
+※2024/12/15の[コミット](https://github.com/project-jedi/jvcl/commit/c3f2093220d4b3ed28713270528c4d7675acf7e6)で修正されています。  
+
 #### JvNet.dpkの修正
 
 D:\JEDI\jvcl\packages\d29_x64\JvNet.dpk 内に[破損](https://github.com/project-jedi/jvcl/blob/ded82d43c9f13fd0dfe52a1559d4c01479da936a/jvcl/packages/d29_x64/JvNet.dpk#L47)があって開くことができませんので修正します。
